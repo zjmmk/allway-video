@@ -3,187 +3,21 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="欧为照明·十九载向未来 电子邀请函">
-<title>欧为照明 · 十九载向未来｜电子邀请函</title>
+<title>欧为照明 · 十九载向未来</title>
 <style>
-  :root{
-    --bg:#070b14;
-    --panel:#0d1424;
-    --gold:#d9b46a;
-    --gold-soft:#f2dda9;
-    --text:#eef2f8;
-    --muted:#93a0b5;
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    min-height:100vh;
-    color:var(--text);
-    background:
-      radial-gradient(900px 500px at 15% -10%, rgba(217,180,106,.16), transparent 60%),
-      radial-gradient(700px 500px at 95% 10%, rgba(80,130,220,.14), transparent 60%),
-      linear-gradient(160deg,#070b14 0%,#0b1220 55%,#070b14 100%);
-    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:32px 16px;
-  }
-  .wrap{width:100%;max-width:960px}
-
-  header{text-align:center;margin-bottom:28px}
-  .eyebrow{
-    display:inline-block;
-    font-size:12px;
-    letter-spacing:.32em;
-    color:var(--gold);
-    border:1px solid rgba(217,180,106,.35);
-    border-radius:999px;
-    padding:6px 16px 6px 20px;
-    margin-bottom:18px;
-  }
-  h1{
-    margin:0;
-    font-size:clamp(26px,5vw,44px);
-    font-weight:600;
-    letter-spacing:.08em;
-    background:linear-gradient(180deg,#fff 0%,var(--gold-soft) 100%);
-    -webkit-background-clip:text;
-    background-clip:text;
-    color:transparent;
-  }
-  .subtitle{margin:12px 0 0;color:var(--muted);font-size:14px;letter-spacing:.14em}
-
-  .player-card{
-    background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.01));
-    border:1px solid rgba(255,255,255,.10);
-    border-radius:20px;
-    padding:14px;
-    box-shadow:0 30px 80px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.06);
-  }
-  .video-shell{
-    position:relative;
-    width:100%;
-    aspect-ratio:16/9;
-    background:#000;
-    border-radius:12px;
-    overflow:hidden;
-  }
-  video{
-    display:block;
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    background:#000;
-  }
-  .cover{
-    position:absolute;
-    inset:0;
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-    gap:22px;
-    text-align:center;
-    padding:24px;
-    background:
-      radial-gradient(circle at 50% 45%, rgba(217,180,106,.14), transparent 55%),
-      linear-gradient(160deg,rgba(7,11,20,.72),rgba(7,11,20,.92));
-    backdrop-filter:blur(2px);
-    transition:opacity .35s ease, visibility .35s ease;
-  }
-  .cover.hide{opacity:0;visibility:hidden;pointer-events:none}
-  .cover .mark{
-    font-size:12px;
-    letter-spacing:.34em;
-    color:var(--gold);
-  }
-  .cover .title{
-    font-size:clamp(20px,4vw,32px);
-    font-weight:600;
-    letter-spacing:.1em;
-  }
-  .play-btn{
-    appearance:none;
-    border:0;
-    cursor:pointer;
-    color:#1a1408;
-    font-size:15px;
-    font-weight:700;
-    letter-spacing:.08em;
-    padding:14px 34px;
-    border-radius:999px;
-    background:linear-gradient(135deg,#f7e6b8,#d9b46a);
-    box-shadow:0 10px 30px rgba(217,180,106,.28);
-    transition:transform .2s ease, box-shadow .2s ease;
-  }
-  .play-btn:hover{transform:translateY(-2px);box-shadow:0 14px 36px rgba(217,180,106,.42)}
-  .play-btn:active{transform:translateY(0)}
-
-  .meta{
-    display:flex;
-    flex-wrap:wrap;
-    align-items:center;
-    justify-content:space-between;
-    gap:10px;
-    padding:14px 6px 2px;
-    font-size:13px;
-    color:var(--muted);
-  }
-  .meta a{color:var(--gold-soft);text-decoration:none;border-bottom:1px solid rgba(242,221,169,.4)}
-  .hint{display:none;margin:10px 6px 2px;padding:12px 14px;border-radius:10px;background:rgba(220,80,80,.12);color:#ffc9c9;font-size:13px;line-height:1.6}
-  .hint.show{display:block}
-
-  footer{text-align:center;margin-top:26px;color:#6e7c92;font-size:12px;letter-spacing:.16em}
+  html,body{margin:0;padding:0;height:100%;background:#000;overflow:hidden}
+  video{display:block;width:100%;height:100%;object-fit:contain;background:#000}
 </style>
 </head>
 <body>
-<main class="wrap">
-  <header>
-    <span class="eyebrow">INVITATION · 2026</span>
-    <h1>欧为照明 · 十九载向未来</h1>
-    <p class="subtitle">诚邀您观看电子邀请函</p>
-  </header>
-
-  <section class="player-card">
-    <div class="video-shell" id="shell">
-      <video id="video" controls playsinline preload="auto">
-        <source src="%E6%AC%A7%E4%B8%BA%E7%85%A7%E6%98%8E-%E5%8D%81%E4%B9%9D%E8%BD%BD%E5%90%91%E6%9C%AA%E6%9D%A5-%E7%94%B5%E5%AD%90%E9%82%80%E8%AF%B7%E5%87%BD.mp4" type="video/mp4">
-        您的浏览器不支持 HTML5 视频播放。
-      </video>
-      <div class="cover" id="cover">
-        <div class="mark">OUWEI LIGHTING</div>
-        <div class="title">十九载向未来</div>
-        <button class="play-btn" id="playBtn" type="button">▶&nbsp; 播放邀请函</button>
-      </div>
-    </div>
-
-    <div class="meta">
-      <span>建议使用 Wi-Fi 环境观看</span>
-      <a id="directLink" href="%E6%AC%A7%E4%B8%BA%E7%85%A7%E6%98%8E-%E5%8D%81%E4%B9%9D%E8%BD%BD%E5%90%91%E6%9C%AA%E6%9D%A5-%E7%94%B5%E5%AD%90%E9%82%80%E8%AF%B7%E5%87%BD.mp4" target="_blank" rel="noopener">直接打开视频 ↗</a>
-    </div>
-    <p class="hint" id="hint">视频加载失败。请确认 mp4 文件与 index.html 位于同一目录/同一仓库分支，并检查文件名是否一致；也可点击上方“直接打开视频”。</p>
-  </section>
-
-  <footer> light up the future · 欧为照明 </footer>
-</main>
-
+<video id="v" autoplay muted playsinline preload="auto">
+  <source src="%E6%AC%A7%E4%B8%BA%E7%85%A7%E6%98%8E-%E5%8D%81%E4%B9%9D%E8%BD%BD%E5%90%91%E6%9C%AA%E6%9D%A5-%E7%94%B5%E5%AD%90%E9%82%80%E8%AF%B7%E5%87%BD.mp4" type="video/mp4">
+</video>
 <script>
-  const video = document.getElementById('video');
-  const cover = document.getElementById('cover');
-  const playBtn = document.getElementById('playBtn');
-  const hint = document.getElementById('hint');
-
-  playBtn.addEventListener('click', () => {
-    cover.classList.add('hide');
-    const p = video.play();
-    if (p && typeof p.catch === 'function') {
-      p.catch(() => { /* 用户可再点击原生控件播放 */ });
-    }
-  });
-
-  video.addEventListener('error', () => hint.classList.add('show'));
-  video.querySelector('source').addEventListener('error', () => hint.classList.add('show'));
+  const v = document.getElementById('v');
+  // 浏览器禁止有声自动播放，因此先静音自动播放；点击画面即可开/关声音
+  v.play().catch(() => { v.muted = true; v.play().catch(() => {}); });
+  v.addEventListener('click', () => { v.muted = !v.muted; });
 </script>
 </body>
 </html>
